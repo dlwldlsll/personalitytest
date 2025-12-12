@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418515565562",
+    "project_id": "personalitytest-8c189",
+    "storage_bucket": "personalitytest-8c189.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418515565562:android:90d730bf50eaf06ad74243",
+        "android_client_info": {
+          "package_name": "com.example.personalitytest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEG-QfegiH-vsX6LihKfEQdie1gNyWfKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
